@@ -12,7 +12,7 @@ We need to design a specific frame to carry/integrate the RDF antennas, camera a
 Using the GPS, and direction data from our antennas we intend to plot the flight path. This can use one of our existing quads equipped with a new GPS unit. 
 
 ## Co-processor 
-Included on the drone will be a processor dedicated to interpreting the samples collected from our antenna array,  and interfacing with the flight controller. The computer will most likely be a Raspberry Pi or BeagleBone Black. This section requires both software and hardware systems designers.
+Included on the drone will be a processor dedicated to interpreting the samples collected from our antenna array,  and interfacing with the flight controller. The computer will most likely be a Raspberry Pi, BeagleBone Black, or an Odroid product (Odroid W). This section requires both software and hardware systems designers.
 
 ## Antenna Design
 Interested in designing, fabricating, and testing antennas that can fly and be RDF antennas.
