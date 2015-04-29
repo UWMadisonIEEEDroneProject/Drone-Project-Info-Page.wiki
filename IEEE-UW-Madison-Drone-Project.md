@@ -21,4 +21,4 @@ Interested in designing, fabricating, and testing antennas that can fly and be R
 Work on RF pulse detection algorithms to discover which direction the pulse is coming from.  Use the DTV-B dongles and figure out how to port it to the flight processor.
 
 ## Ground Apps
-Modify the OpenPilot Ground Control Station to show the RDF output and create a heat map to show areas that the radio locator collar may be located. This will require heavy graphical software development.
+Modify the OpenPilot Ground Control Station to show the RDF output and create a heat map to show areas that the radio locator collar may be located. This will require heavy graphical software development.  A virtual machine has been set up to create a standard environment for developing OpenPilot.  A guide to using the VM is available [here](https://github.com/UWMadisonIEEEDroneProject/Drone-Project-Info-Page/wiki/Developing-Open-Pilot).
