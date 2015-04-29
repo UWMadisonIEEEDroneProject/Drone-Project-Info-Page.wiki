@@ -1,10 +1,10 @@
-## Open Pilot Development VM ##
+## Open Pilot Development VM
 
 To ease in getting started with the development of Open Pilot, we have setup a virtual machine with 64-bit Ubuntu 14.10 that is available here.  The goal behind setting this VM up was to have a standard development environment, and to ease in developing the Open Pilot software without having to set up the build environment.
 
 This VM is setup with the 64-bit version of Ubuntu 14.10.  It has the default Unity desktop environment installed, as well as the Cinnamon desktop environment, which is set as the default when booting the included account.  Our fork of the Open Pilot project, available here, has been cloned and built on this machine.  The VM has a snapshot of the state the machine was in when it was uploaded; this snapshot is `Deploy`.  Additionally, the account on this VM has some useful aliases specified in `.bashrc` and (in my opinion) improved tab behavior in `.inputrc`.
 
-## Getting Started ##
+## Getting Started
 
 You will need a machine with at least 30 GB of free space.  It is probably best if you have administrative privileges.
 
@@ -16,7 +16,7 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 4. After the virtual machine finishes downloading, upzip the download.
 
-## Setup the VM ##
+## Setup the VM
 
 1. Launch Virtual Box.
 
@@ -30,7 +30,7 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 6. Click `Import`.
 
-## Starting the VM ##
+## Starting the VM
 
 1. You should now see a new VMin the column along the left of the Virual Box window.
 
@@ -42,7 +42,7 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 5. You should now have loaded onto the Ubuntu desktop.
 
-## First Time Use ##
+## First Time Use
 
 1. The first step is to run `gitConfigScript` from a terminal window.  This will set up you git profile on the machine.  If you plan on sharing this VM, run this script whenever you login.
 
@@ -54,7 +54,7 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 5. Use the VM however you would use any install of Linux.
 
-## Important External Documentation ##
+## Important External Documentation
 
 * [Open Pilot Developer Wiki Main page](https://wiki.openpilot.org/display/WIKI/OpenPilot+Developer+Manual)
 
