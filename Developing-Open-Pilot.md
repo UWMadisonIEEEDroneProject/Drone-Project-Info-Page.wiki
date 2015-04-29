@@ -14,20 +14,36 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 # Setup the VM #
 
-1. Launch Virtual Box
+1. Launch Virtual Box.
 
-2. Select `File -> Import Appliance`
+2. Select `File -> Import Appliance`.
 
-3. Using the file browser, navigate to the folder you unzipped the virtual machine to and select `IEEE Drone Open Pilot Build.ovf`
+3. Using the file browser, navigate to the folder you unzipped the virtual machine to and select `IEEE Drone Open Pilot Build.ovf`.
 
-4. Click `Next`
+4. Click `Next`.
 
 5. Adjust the CPU and RAM settings as necessary for the physical machine you are working with.  I usually set the CPU value equal to the number of physical cores my host machine has and the RAM value equal to about half of the physical memory available on the host.
 
-6. Click `Import`
+6. Click `Import`.
 
 # Starting the VM #
 
+1. You should now see a new VMin the column along the left of the Virual Box window.
 
+2. Select the new VM and click `Start` at the top of the Virtual Box interface.
 
+3. You should now see a new menu going through some boot information.  Once the VM loads the GNU GRUB menu, click into this window, use the arrow keys to select `Ubuntu` and press `Enter`.
 
+4. After a bit, you will be presented with the Ubuntu login screen.  You should see an account with my name (Jakob Olandt).  Enter the IEEE UW Madison password (ask someone for this password if you don't know it).
+
+5. You should now have loaded onto the Ubuntu desktop.
+
+# First Time Use #
+
+1. The first step is to run `gitConfigScript` from a terminal window.  This will set up you git profile on the machine.  If you plan on sharing this VM, run this script whenever you login.
+
+2. Now you can navigate to the directory where our fork of the Open Pilot project has been checked out.  `cd ~/IEEE_Drone/OpenPilot`.
+
+3. If you wish, you can start Eclipse from the start menu, which should open the project by default.
+
+4. The command `gcs` has been aliased in the .bashrc for this account to run OpenPilot GCS from the project build directory.
