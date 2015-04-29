@@ -10,7 +10,7 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 1. Download the [virtual machine](https://drive.google.com/open?id=0B42DL69ZZixQclpnTWxULS1zam8&authuser=0).  Start this first because it is a large download.
 
-2. Download Virtual Box.  This is the virtualization software that the virtual machine was set up with.  The VM might work with VMWare too, if that is the only virtualization software available.  Virtual Box was preferred because it includes the ability to take snapshots of the VM, which is not an option with the free version of VMWare.  Choose the version of Virtual Box appropriate for your OS; make sure to select a 64-bit version if installing on a Linux host.
+2. Download [Virtual Box](https://www.virtualbox.org/wiki/Downloads).  This is the virtualization software that the virtual machine was set up with.  The VM might work with VMWare too, if that is the only virtualization software available.  Virtual Box was preferred because it includes the ability to take snapshots of the VM, which is not an option with the free version of VMWare.  Choose the version of Virtual Box appropriate for your OS; make sure to select a 64-bit version if installing on a Linux host.
 
 3. Install Virtual Box.
 
@@ -56,4 +56,6 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 ## Important External Documentation ##
 
+* [Open Pilot Developer Wiki Main page](https://wiki.openpilot.org/display/WIKI/OpenPilot+Developer+Manual)
 
+* [OP Wiki Make Instructions](https://wiki.openpilot.org/display/WIKI/Make+Basics)
