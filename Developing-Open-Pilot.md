@@ -1,6 +1,6 @@
 To ease in getting started with the development of Open Pilot, we have setup a virtual machine with 64-bit Ubuntu 14.10 that is available here.  The goal behind setting this VM up was to have a standard development environment, and to ease in developing the Open Pilot software without having to set up the build environment.
 
-# Getting Started #
+## Getting Started ##
 
 You will need a machine with at least 30 GB of free space.  It is probably best if you have administrative privileges.
 
@@ -12,7 +12,7 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 4. After the virtual machine finishes downloading, upzip the download.
 
-# Setup the VM #
+## Setup the VM ##
 
 1. Launch Virtual Box.
 
@@ -26,7 +26,7 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 6. Click `Import`.
 
-# Starting the VM #
+## Starting the VM ##
 
 1. You should now see a new VMin the column along the left of the Virual Box window.
 
@@ -38,7 +38,7 @@ You will need a machine with at least 30 GB of free space.  It is probably best 
 
 5. You should now have loaded onto the Ubuntu desktop.
 
-# First Time Use #
+## First Time Use ##
 
 1. The first step is to run `gitConfigScript` from a terminal window.  This will set up you git profile on the machine.  If you plan on sharing this VM, run this script whenever you login.
 
